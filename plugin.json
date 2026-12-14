@@ -1,0 +1,10 @@
+{
+  "name": "Célestia TDP",
+  "author": "Leo",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["tdp", "amd", "intel", "celestia", "bazzite"],
+    "description": "Gestionnaire universel de profils TDP (AMD & Intel) de la suite Célestia."
+  }
+}
